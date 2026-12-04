@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101620">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; connect-src 'self' https:; object-src 'none'; base-uri 'none'">
+<title>ELTV · Counter-Strike Major</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="bundled.js"></script>
+<script defer src="logos.js"></script>
+<script defer src="covers.js"></script>
+<script defer src="rules.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="data.js"></script>
+<script defer src="sync-config.js"></script>
+<script defer src="sync.js"></script>
+<script defer src="wikipedia.js"></script>
+<script defer src="bo3-results.js"></script>
+<script defer src="providers.js"></script>
+<script defer src="live-score.js"></script>
+<script defer src="analysis.js"></script>
+<script defer src="match-context.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="shell mast-inner">
+  <button id="menu" class="icon-button menu-button" data-act="menu" aria-controls="drawer" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true"></span></button>
+  <div class="brand"><img src="icon.svg" alt=""><strong>ELTV</strong></div>
+  <div id="mast-status" class="mast-status"></div>
+</div></header>
+<main id="board-page" class="shell">
+  <section id="hero" class="hero" aria-labelledby="event-title"></section>
+  <section id="podium"></section>
+  <div class="stage-tools"><nav id="stages" class="stages"></nav><div id="stage-action"></div></div>
+  <section class="board-section" id="board-section"></section>
+  <footer class="footer" id="footer"></footer>
+</main>
+<main id="section-page" class="shell section-page" aria-labelledby="section-title" hidden>
+  <h1 id="section-title" tabindex="-1"></h1>
+  <div id="section-content"></div>
+</main>
+<nav id="dock" class="dock" hidden></nav>
+<dialog id="drawer" class="drawer"><nav id="drawer-links"></nav></dialog>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

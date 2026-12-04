@@ -1,0 +1,30 @@
+# Build outputs and Android artifacts
+/build/
+/out/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.jar
+
+# Local credentials and signing material
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Tooling and OS noise
+node_modules/
+.gradle/
+.android/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]

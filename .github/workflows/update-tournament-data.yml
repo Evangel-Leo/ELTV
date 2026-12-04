@@ -1,0 +1,58 @@
+name: Update tournament data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+concurrency:
+  group: tournament-data
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: vars.ELTV_SOURCE_URL != '' || vars.ELTV_PANDASCORE_CONFIG != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test event profiles and import rules
+        run: node --test tests/*.test.cjs
+      - name: Import authorized JSON
+        if: vars.ELTV_PANDASCORE_CONFIG == ''
+        env:
+          ELTV_SOURCE_URL: ${{ vars.ELTV_SOURCE_URL }}
+          ELTV_DATA_TOKEN: ${{ secrets.ELTV_DATA_TOKEN }}
+        run: node tools/update-data.cjs
+      - name: Import verified PandaScore finals
+        if: vars.ELTV_PANDASCORE_CONFIG != ''
+        env:
+          ELTV_PANDASCORE_CONFIG: ${{ vars.ELTV_PANDASCORE_CONFIG }}
+          ELTV_PANDASCORE_TOKEN: ${{ secrets.ELTV_PANDASCORE_TOKEN }}
+        run: node tools/pandascore.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-tournament-data
+          path: data/published/current.json
+          if-no-files-found: error
+  publish:
+    needs: validate
+    if: vars.ELTV_PUBLISH == 'true' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-tournament-data
+          path: data/published/
+      - name: Publish checked release
+        run: |
+          git add data/published/current.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Update tournament dataset"
+          git push

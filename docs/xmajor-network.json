@@ -1,0 +1,1089 @@
+{
+  "capturedDate": "2026-12-04",
+  "browser": "Chromium via Playwright, anonymous",
+  "network": [
+    {
+      "phase": "online",
+      "type": "document",
+      "method": "GET",
+      "url": "https://www.bilibili.com/toy/xmajor"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibili.com/toy/xmajor",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/reporter-pb/index.js"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-host.js"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/addon/index.js"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/pc-detail/index.js"
+    },
+    {
+      "phase": "online",
+      "type": "document",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/index.html"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/addon/index.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/pc-detail/index.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-host.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/reporter-pb/index.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/index.html",
+      "cacheControl": "private, no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/polaris_web_conf/polaris/webcnf/event.cnf"
+    },
+    {
+      "phase": "online",
+      "type": "stylesheet",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/css/style.css?v=mx8zrjcw"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/data.js?v=mx8zrjcw"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/toy-rank.js?v=mx8zrjcw"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/app.js?v=mx8zrjcw"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/user/info"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/related/videos"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/plaza/category"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/detail"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/hand_thumbsup_line/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/bubble_comment_line/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/star_favorite_line/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_share_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/version_history_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC_svg/mine_creative_center/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/menu_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/xmark_close_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/static/jinkela/long/unify-http-request/forticket.min.js"
+    },
+    {
+      "phase": "online",
+      "type": "document",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/static/jinkela/long/unify-http-request/forticket.min.js",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://api.bilibili.com/bapis/bilibili.api.ticket.v1.Ticket/GenWebTicket"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/frontend/finger/spi_v2"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/css/style.css?v=mx8zrjcw",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/detail",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/card"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/author/toys"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/xmajor/icon_47977_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/face/053a69511aabf97e035bbd374492312cb6e2ded0.webp@72w_72h_1c.webp"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/face/053a69511aabf97e035bbd374492312cb6e2ded0.webp@80w_80h_1c.webp"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/plus_add_line/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/hand_thumbsup_fill/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/bubble_comment_fill/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/star_favorite_fill/v2.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_share_fill/v1.json"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/user/info",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/version_history_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/related/videos",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/archive/fd7c2b5a5fa7e46d84e318cb20cc7f13e4903f8d.jpg"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/archive/09bf01dae58e62c1c8e64af1aaf11b8fff186ee5.jpg"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i1.hdslb.com/bfs/archive/c9d81ae2a99b331a89761f47bb487d0a799da5a0.jpg"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_forward_right_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/uploader_name_square_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/playdata_square_line/v1.json"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/plaza/category",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/data.js?v=mx8zrjcw",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/c93cb1da-4f9f-4e5b-bf1d-5dcfa29441bb.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/0b0cb86d-f155-4b12-a25d-df6f1c906353.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/3avpeuj9fIhdehr3/icon_47237_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/rhythm-vocaloid/icon_44403_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/1b140b92-cc08-43b1-94af-177e70dc2cec.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/396c0f57-0ed4-4ddd-8af1-1ee478d6f4b4.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/fx-simple/icon_24785_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/8DkzedG4BWFyzXfX/icon_27663_upload.png"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/bapis/bilibili.api.ticket.v1.Ticket/GenWebTicket",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/star_favorite_fill/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_forward_right_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/frontend/finger/spi_v2",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/author/toys",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/rsjjl/icon_51964_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/scrap-line/icon_70903_upload.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/yuzheng/icon_46361_upload.png"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_share_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC_svg/mine_creative_center/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/plus_add_line/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/menu_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/polaris_web_conf/polaris/webcnf/event.cnf",
+      "cacheControl": "max-age=60"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/web-interface/card",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/xmark_close_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/bubble_comment_fill/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC_svg/signage_bigmember/v1.json"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/hand_thumbsup_line/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/face/053a69511aabf97e035bbd374492312cb6e2ded0.webp@72w_72h_1c.webp",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/playdata_square_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/uploader_name_square_line/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/bubble_comment_line/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/toy-rank.js?v=mx8zrjcw",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/star_favorite_line/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/hand_thumbsup_fill/v2.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC/arrow_share_fill/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/face/053a69511aabf97e035bbd374492312cb6e2ded0.webp@80w_80h_1c.webp",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/xmajor/icon_47977_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/archive/fd7c2b5a5fa7e46d84e318cb20cc7f13e4903f8d.jpg",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/archive/09bf01dae58e62c1c8e64af1aaf11b8fff186ee5.jpg",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/svg-next/BDC_svg/signage_bigmember/v1.json",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i1.hdslb.com/bfs/archive/c9d81ae2a99b331a89761f47bb487d0a799da5a0.jpg",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/0b0cb86d-f155-4b12-a25d-df6f1c906353.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/rhythm-vocaloid/icon_44403_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/c93cb1da-4f9f-4e5b-bf1d-5dcfa29441bb.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/8DkzedG4BWFyzXfX/icon_27663_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/3avpeuj9fIhdehr3/icon_47237_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/1b140b92-cc08-43b1-94af-177e70dc2cec.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/fx-simple/icon_24785_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/rsjjl/icon_51964_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/scrap-line/icon_70903_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy-icon/396c0f57-0ed4-4ddd-8af1-1ee478d6f4b4.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://i0.hdslb.com/bfs/static/toy/app/yuzheng/icon_46361_upload.png",
+      "cacheControl": "max-age=31536000"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/js/app.js?v=mx8zrjcw",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/mouz.svg"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/fut.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/vitality.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/g2.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/furia.svg"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/nip.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/aurora.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/1win.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/spirit.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/astralis.svg"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/betboom.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/nemiga.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/falcons.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/100-thieves.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/legacy.png"
+    },
+    {
+      "phase": "online",
+      "type": "image",
+      "method": "GET",
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/navi.svg"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/storage/get"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/spirit.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/storage/get",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/betboom.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/g2.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/fut.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/legacy.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/vitality.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/nemiga.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/mouz.svg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/aurora.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/nip.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/astralis.svg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/falcons.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/storage/get"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/navi.svg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/1win.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/storage/get",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/100-thieves.png",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/toy/storage/get"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/toy/storage/get",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://www.bilibilitoy.com/toy/xmajor/54801152871424-v78688/assets/teams/furia.svg",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "phase": "online",
+      "type": "script",
+      "method": "GET",
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/minntaki-wasm-sdk/bili-sc-sdk.umd.js"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://s1.hdslb.com/bfs/seed/jinkela/short/minntaki-wasm-sdk/bili-sc-sdk.umd.js",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "phase": "online",
+      "type": "xhr",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/internal/gaia-gateway/ExGetAxe"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/internal/gaia-gateway/ExGetAxe",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "xhr",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/internal/gaia-gateway/ExClimbCongLing"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://api.bilibili.com/x/internal/gaia-gateway/ExClimbCongLing",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "online",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "online",
+      "status": 200,
+      "url": "https://data.bilibili.com/v2/log/web",
+      "cacheControl": "no-cache"
+    },
+    {
+      "phase": "offline",
+      "type": "document",
+      "method": "GET",
+      "url": "https://www.bilibili.com/toy/xmajor"
+    },
+    {
+      "phase": "offline",
+      "type": "fetch",
+      "method": "POST",
+      "url": "https://data.bilibili.com/v2/log/web"
+    },
+    {
+      "phase": "offline",
+      "url": "https://www.bilibili.com/toy/xmajor",
+      "error": {
+        "errorText": "net::ERR_INTERNET_DISCONNECTED"
+      }
+    },
+    {
+      "phase": "offline",
+      "type": "document",
+      "method": "GET",
+      "url": "https://www.bilibili.com/toy/xmajor"
+    },
+    {
+      "phase": "offline",
+      "url": "https://www.bilibili.com/toy/xmajor",
+      "error": {
+        "errorText": "net::ERR_INTERNET_DISCONNECTED"
+      }
+    }
+  ],
+  "offlineReload": "net::ERR_INTERNET_DISCONNECTED",
+  "blockedFetchExperiment": {
+    "blocked": [
+      "/bfs/polaris_web_conf/polaris/webcnf/event.cnf",
+      "/x/toy/user/info",
+      "/x/toy/related/videos",
+      "/x/toy/plaza/category",
+      "/x/toy/detail",
+      "/bfs/svg-next/BDC/hand_thumbsup_line/v2.json",
+      "/bfs/svg-next/BDC/bubble_comment_line/v2.json",
+      "/bfs/svg-next/BDC/star_favorite_line/v2.json",
+      "/bfs/svg-next/BDC/arrow_share_line/v1.json",
+      "/bfs/svg-next/BDC/version_history_line/v1.json",
+      "/bfs/svg-next/BDC_svg/mine_creative_center/v1.json",
+      "/bfs/svg-next/BDC/menu_line/v1.json",
+      "/bfs/svg-next/BDC/xmark_close_line/v1.json",
+      "/bfs/svg-next/BDC/hand_thumbsup_line/v2.json",
+      "/bfs/svg-next/BDC/bubble_comment_line/v2.json",
+      "/bfs/svg-next/BDC/star_favorite_line/v2.json",
+      "/bfs/svg-next/BDC/arrow_share_line/v1.json",
+      "/bfs/svg-next/BDC/version_history_line/v1.json",
+      "/bfs/svg-next/BDC_svg/mine_creative_center/v1.json",
+      "/bfs/svg-next/BDC/menu_line/v1.json",
+      "/bfs/svg-next/BDC/xmark_close_line/v1.json",
+      "/x/toy/storage/get",
+      "/bapis/bilibili.api.ticket.v1.Ticket/GenWebTicket",
+      "/bapis/bilibili.api.ticket.v1.Ticket/GenWebTicket",
+      "/x/frontend/finger/spi_v2"
+    ],
+    "frame": {
+      "origin": "https://www.bilibilitoy.com",
+      "teams": 32,
+      "local": "SecurityError",
+      "db": "UnknownError",
+      "cache": "SecurityError",
+      "sw": "NotSupportedError",
+      "displayedSwissRoundStates": [
+        "第 1 轮已结束",
+        "第 2 轮已结束",
+        "第 3 轮进行中"
+      ]
+    }
+  }
+}

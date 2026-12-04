@@ -1,0 +1,110 @@
+{
+  "checkedUtcDate": "2026-12-04",
+  "requests": [
+    {
+      "provider": "Wikimedia",
+      "url": "https://en.wikipedia.org/w/rest.php/v1/page/PGL_Major_Singapore_2026/html",
+      "http": 200,
+      "revision": 1389427634,
+      "revisionTime": "2026-12-03T17:18:53Z",
+      "normalizedFixtures": 90
+    },
+    {
+      "provider": "PandaScore",
+      "url": "https://api.pandascore.co/csgo/matches/past",
+      "http": 403,
+      "body": {
+        "error": "Token is missing"
+      }
+    },
+    {
+      "provider": "GRID",
+      "url": "https://api-op.grid.gg/central-data/graphql",
+      "http": 200,
+      "body": {
+        "errors": [
+          {
+            "message": "Requester unauthorized to make query",
+            "path": [
+              "queryValue"
+            ],
+            "extensions": {
+              "errorType": "UNAUTHENTICATED"
+            }
+          }
+        ],
+        "data": null
+      }
+    },
+    {
+      "provider": "Cito",
+      "url": "https://api.citoapi.com/api/v1/cs2/live",
+      "http": 401,
+      "body": {
+        "errorCode": "MISSING_API_KEY"
+      }
+    },
+    {
+      "provider": "BO3.gg",
+      "url": "https://api.bo3.gg/api/v2/matches/live?date=2026-12-04&utc_offset=0&filter%5Bdiscipline_id%5D%5Beq%5D=1",
+      "http": 200,
+      "responseTime": "2026-12-04T14:46:08Z",
+      "maxAgeSeconds": 15,
+      "matchCount": 12,
+      "singaporeMatchSamples": [
+        {
+          "slug": "aurora-gaming-vs-100-thieves-04-12-2026",
+          "status": "current",
+          "team1_score": 1,
+          "team2_score": 0,
+          "games": [
+            {
+              "number": 3,
+              "status": "upcoming"
+            },
+            {
+              "number": 2,
+              "status": "current",
+              "map_name": "de_dust2"
+            },
+            {
+              "number": 1,
+              "status": "finished",
+              "map_name": "de_nuke"
+            }
+          ]
+        },
+        {
+          "slug": "furia-vs-1win-04-12-2026",
+          "status": "current",
+          "team1_score": 0,
+          "team2_score": 0,
+          "games": [
+            {
+              "number": 3,
+              "status": "upcoming"
+            },
+            {
+              "number": 2,
+              "status": "upcoming"
+            },
+            {
+              "number": 1,
+              "status": "current",
+              "map_name": "de_cache"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "BO3.gg",
+      "url": "https://api.bo3.gg/api/v1/live/matches/134454/last_snapshot",
+      "http": 404,
+      "body": {
+        "status": "not_found",
+        "message": "Snapshot for the match not found"
+      }
+    }
+  ]
+}
